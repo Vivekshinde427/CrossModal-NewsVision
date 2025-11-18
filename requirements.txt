@@ -1,0 +1,10 @@
+torch
+transformers
+Pillow
+scikit-learn
+numpy
+pandas
+streamlit
+ftfy
+regex
+tqdm
